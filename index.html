@@ -64,6 +64,7 @@ html[lang=ar] h2 small{text-align:right}
 .shot{aspect-ratio:16/10;background:#000;overflow:hidden;border-bottom:1px solid var(--line)}
 .proj.feat .shot{aspect-ratio:auto;min-height:300px;border-bottom:0}
 .shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform 4s ease;display:block}
+.proj.feat .shot img{object-fit:contain;object-position:center}
 .proj:hover .shot img{transform:scale(1.06)}
 .mock{width:100%;height:100%;display:grid;place-items:center;font-weight:900;font-size:34px;color:#fff;position:relative}
 .mock:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,transparent 1px 38px),repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 1px,transparent 1px 38px)}
@@ -230,4 +231,4 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('.rv').forEach(e=>io.observe(e));
 </script>
 </body>
-              </html>
+  </html>
