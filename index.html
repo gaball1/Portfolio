@@ -208,7 +208,7 @@ footer{position:relative;z-index:1;text-align:center;color:var(--mut);padding:30
 <script>
 const R=document.documentElement,g=document.getElementById('glow');
 addEventListener('pointermove',e=>{g.style.left=e.clientX+'px';g.style.top=e.clientY+'px'});
-const LL={ar:["Full-stack Engineer","Flutter Developer","ERP & POS builder","واجهات عربي أولاً"],en:["Full-stack Engineer","Flutter Developer","ERP & POS builder","Arabic-first UX"]};
+const LL={ar:["مهندس برمجيات","مهندس full-stack","أبني أنظمة ERP","مهندس backend"],en:["Software Engineer","Full-Stack Engineer","ERP Systems Builder","Backend Engineer"]};
 const t=document.getElementById('type');let i=0,j=0,d=false;
 (function tick(){const w=LL[R.lang][i%4];t.textContent='> '+w.slice(0,j);if(!d&&j++>=w.length){d=true;return setTimeout(tick,1400)}if(d&&j--<=0){d=false;i=(i+1)%4}setTimeout(tick,d?35:80)})();
 const CODE={ar:'// بيشتغل وإنت نايم',en:'// runs while you sleep'};
